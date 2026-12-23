@@ -6,24 +6,17 @@
 
 LuuMo 是 Apple Vision Pro 上的第三方 B 站客户端。播放时可以在窗口和沉浸影院之间切换。
 
+## 经典沉浸模式
+
+![经典沉浸模式下的樱花画面，弹幕在银幕上方，地板和天花板映出淡粉色的光](screenshots/classic.png)
+
+经典沉浸模式参考了 Apple TV 的「电影院」场景。银幕上的光会映在地板和天花板上，两处反光可以分别开关。
+
 ## 手势一键三连
 
 在影院里竖起大拇指点赞，保持几秒就能一键三连。
 
 ![竖起拇指后，点赞、投币和收藏图标亮起](screenshots/triple.webp)
-
-## 巨幕影院
-
-![巨幕影院的曲面银幕上正在播放《名侦探柯南》，下方能看到前排座椅](screenshots/giant.jpg)
-
-巨幕影院支持曲面银幕，座椅上的反光会随画面变化。
-
-<p align="center">
-  <a href="screenshots/seats-red.jpg"><img width="49%" src="screenshots/seats-red.jpg" alt="片头红光映在一排排座椅的头枕上"></a>
-  <a href="screenshots/seats-white.jpg"><img width="49%" src="screenshots/seats-white.jpg" alt="切到白底片名后，同一排头枕边缘变成冷白色"></a>
-</p>
-
-[座椅反光对比原图](CINEMA.md)
 
 ## 巨幕影院 · 琥珀
 
@@ -38,22 +31,36 @@ LuuMo 是 Apple Vision Pro 上的第三方 B 站客户端。播放时可以在�
   <sub>左图为播放时的侧面视角，右图为影厅模型预览。</sub>
 </p>
 
-## 经典沉浸模式
+## 巨幕影院
 
-![经典沉浸模式下的樱花画面，弹幕在银幕上方，地板和天花板映出淡粉色的光](screenshots/classic.png)
+![巨幕影院的曲面银幕上正在播放《名侦探柯南》，下方能看到前排座椅](screenshots/giant.jpg)
 
-黑色背景下，地板和天花板的反光可以分别开关。两处都关掉，就只剩下银幕。
+巨幕影院支持曲面银幕，座椅上的反光会随画面变化。
+
+<p align="center">
+  <a href="screenshots/seats-red.jpg"><img width="49%" src="screenshots/seats-red.jpg" alt="片头红光映在一排排座椅的头枕上"></a>
+  <a href="screenshots/seats-white.jpg"><img width="49%" src="screenshots/seats-white.jpg" alt="切到白底片名后，同一排头枕边缘变成冷白色"></a>
+</p>
+
+[座椅反光对比原图](CINEMA.md)
+
+## 空间弹幕
+
+转头看向银幕两侧，也能看到飘过的弹幕。
+
+![转头看向影厅两侧，弹幕在银幕以外的空间继续滚动](screenshots/spatial-danmaku.webp)
 
 ## 窗口播放
 
 ![自定义播放器的左侧是相关推荐，右侧是评论，弹幕在视频上方滚动](screenshots/custom-player.jpg)
 
-## 推荐和搜索
+## 推荐
 
-<p align="center">
-  <a href="screenshots/discover.jpg"><img width="49%" src="screenshots/discover.jpg" alt="客厅里的推荐页，四列视频卡片"></a>
-  <a href="screenshots/search.jpg"><img width="49%" src="screenshots/search.jpg" alt="搜索名侦探柯南，查看影片和相关视频"></a>
-</p>
+[![推荐页，四列视频卡片](screenshots/discover.jpg)](screenshots/discover.jpg)
+
+## 搜索
+
+[![搜索《名侦探柯南》，查看番剧和相关视频](screenshots/search.jpg)](screenshots/search.jpg)
 
 ---
 
