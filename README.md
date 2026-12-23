@@ -1,0 +1,58 @@
+![LuuMo 眨眼小电视图标 · 在 Apple Vision Pro 上看 B 站](brand.png)
+
+<p align="center">
+  <a href="https://testflight.apple.com/join/QnE192p9"><strong>加入 TestFlight 测试</strong></a>　·　<a href="TESTFLIGHT.md#应用截图">更多截图</a>　·　<a href="TESTFLIGHT.md#反馈与支持">反馈问题</a>
+</p>
+
+LuuMo 是 Apple Vision Pro 上的第三方 B 站客户端。播放时可以在窗口和沉浸影院之间切换。
+
+## 巨幕影院
+
+![巨幕影院的曲面银幕上正在播放《名侦探柯南》，下方能看到前排座椅](screenshots/giant.jpg)
+
+巨幕影院支持曲面银幕，座椅上的反光会随画面变化。
+
+<p align="center">
+  <a href="screenshots/seats-red.jpg"><img width="49%" src="screenshots/seats-red.jpg" alt="片头红光映在一排排座椅的头枕上"></a>
+  <a href="screenshots/seats-white.jpg"><img width="49%" src="screenshots/seats-white.jpg" alt="切到白底片名后，同一排头枕边缘变成冷白色"></a>
+</p>
+
+[座椅反光对比原图](CINEMA.md)
+
+## 巨幕影院 · 琥珀
+
+![琥珀影厅正面，曲面银幕前是深红色座椅和两条过道](screenshots/amber.png)
+
+「琥珀」是巨幕影院的另一种外观。暖色灯带从两侧墙面延伸到拱顶，过道两旁是深红色座椅。
+
+<p align="center">
+  <a href="screenshots/amber-side.png"><img width="49%" src="screenshots/amber-side.png" alt="从侧面看琥珀影厅的灯带和曲面银幕"></a>
+  <a href="screenshots/amber-model.png"><img width="49%" src="screenshots/amber-model.png" alt="琥珀影厅模型预览，展示拱顶、银幕和座位布局"></a>
+  <br>
+  <sub>左图为播放时的侧面视角，右图为影厅模型预览。</sub>
+</p>
+
+## 经典沉浸模式
+
+![经典沉浸模式下的樱花画面，弹幕在银幕上方，地板和天花板映出淡粉色的光](screenshots/classic.png)
+
+黑色背景下，地板和天花板的反光可以分别开关。两处都关掉，就只剩下银幕。
+
+## 窗口播放
+
+![自定义播放器的左侧是相关推荐，右侧是评论，弹幕在视频上方滚动](screenshots/custom-player.jpg)
+
+## 推荐和搜索
+
+<p align="center">
+  <a href="screenshots/discover.jpg"><img width="49%" src="screenshots/discover.jpg" alt="客厅里的推荐页，四列视频卡片"></a>
+  <a href="screenshots/search.jpg"><img width="49%" src="screenshots/search.jpg" alt="搜索名侦探柯南，查看影片和相关视频"></a>
+</p>
+
+---
+
+LuuMo 需要 visionOS 26 或更高版本。[安装和播放说明](TESTFLIGHT.md)
+
+巨幕影院、推荐和搜索截图来自 visionOS 27.0 模拟器。截图中的视频、封面和商标归各自权利人所有。
+
+[隐私政策](https://gist.github.com/lixiekun/1971aae375105c95fded925a9e87a534) · [技术支持](https://gist.github.com/lixiekun/eec0407ef85ff6238a10bc6d092698ee)
