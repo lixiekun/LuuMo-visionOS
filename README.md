@@ -18,19 +18,6 @@ LuuMo 是 Apple Vision Pro 上的第三方 B 站客户端。播放时可以在�
 
 ![竖起拇指后，点赞、投币和收藏图标亮起](screenshots/triple.webp)
 
-## 巨幕影院 · 琥珀
-
-![琥珀影厅正面，曲面银幕前是深红色座椅和两条过道](screenshots/amber.png)
-
-「琥珀」是巨幕影院的另一种外观。暖色灯带从两侧墙面延伸到拱顶，过道两旁是深红色座椅。
-
-<p align="center">
-  <a href="screenshots/amber-side.png"><img width="49%" src="screenshots/amber-side.png" alt="从侧面看琥珀影厅的灯带和曲面银幕"></a>
-  <a href="screenshots/amber-model.png"><img width="49%" src="screenshots/amber-model.png" alt="琥珀影厅模型预览，展示拱顶、银幕和座位布局"></a>
-  <br>
-  <sub>左图为播放时的侧面视角，右图为影厅模型预览。</sub>
-</p>
-
 ## 巨幕影院
 
 ![巨幕影院的曲面银幕上正在播放《名侦探柯南》，下方能看到前排座椅](screenshots/giant.jpg)
@@ -50,17 +37,34 @@ LuuMo 是 Apple Vision Pro 上的第三方 B 站客户端。播放时可以在�
 
 ![转头看向影厅两侧，弹幕在银幕以外的空间继续滚动](screenshots/spatial-danmaku.webp)
 
+## 巨幕影院 · 琥珀
+
+![琥珀影厅正面，曲面银幕前是深红色座椅和两条过道](screenshots/amber.png)
+
+「琥珀」是巨幕影院的另一种外观。暖色灯带从两侧墙面延伸到拱顶，过道两旁是深红色座椅。
+
+<p align="center">
+  <a href="screenshots/amber-side.png"><img width="49%" src="screenshots/amber-side.png" alt="从侧面看琥珀影厅的灯带和曲面银幕"></a>
+  <a href="screenshots/amber-model.png"><img width="49%" src="screenshots/amber-model.png" alt="琥珀影厅模型预览，展示拱顶、银幕和座位布局"></a>
+  <br>
+  <sub>左图为播放时的侧面视角，右图为影厅模型预览。</sub>
+</p>
+
 ## 窗口播放
 
 ![自定义播放器的左侧是相关推荐，右侧是评论，弹幕在视频上方滚动](screenshots/custom-player.jpg)
 
+## 番剧
+
+[![番剧首页的分区导航、轮播推荐和番剧海报](screenshots/bangumi-window.jpg)](screenshots/01-bangumi.webp)
+
 ## 推荐
 
-[![推荐页，四列视频卡片](screenshots/discover.jpg)](screenshots/discover.jpg)
+[![推荐页，四列视频卡片](screenshots/discover-window.jpg)](screenshots/discover.jpg)
 
 ## 搜索
 
-[![搜索《名侦探柯南》，查看番剧和相关视频](screenshots/search.jpg)](screenshots/search.jpg)
+[![搜索《名侦探柯南》，查看番剧和相关视频](screenshots/search-window.jpg)](screenshots/search.jpg)
 
 ---
 
